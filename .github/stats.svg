@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Niek&#39;s GitHub Stats:, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4144, Total Commits  (last year) : 12927, Total PRs: 232, Total Issues: 281, Contributed to (last year): 58</desc>
+        <desc id="descId">Total Stars Earned: 4146, Total Commits  (last year) : 12942, Total PRs: 232, Total Issues: 281, Contributed to (last year): 58</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 4.876323310867607;
+        stroke-dashoffset: 4.870887762671278;
       }
     }
   
