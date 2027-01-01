@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Niek&#39;s GitHub Stats:, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4167, Total Commits  (last year) : 12399, Total PRs: 247, Total Issues: 281, Contributed to (last year): 60</desc>
+        <desc id="descId">Total Stars Earned: 4167, Total Commits  (last year) : 12417, Total PRs: 247, Total Issues: 281, Contributed to (last year): 60</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
